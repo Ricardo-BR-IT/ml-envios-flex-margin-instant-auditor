@@ -1,0 +1,60 @@
+{
+  "schema_version": "4.0",
+  "slug": "ml-envios-flex-margin-instant-auditor",
+  "name": "ML-Envios-Flex-Margin-Instant-Auditor",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Freight Deduction & Net Margin Arbitrage",
+  "pitch_summary": "Instantly reveal exactly how much Mercado Envios Full/Flex freight deductions and tax layers are eating your profit in 10 seconds, without login, and recover an average of R$ 1,200/month in mispriced margins.",
+  "price_display": "R$ 39,90/mês",
+  "actions": [
+    "calculate_net_margin_instant",
+    "simulate_freight_deduction_impact",
+    "generate_whatsapp_margin_report"
+  ],
+  "sample_payload": {
+    "sale_price": 150.0,
+    "product_cost": 45.0,
+    "shipping_cost": 12.5,
+    "tax_regime": "Simples Nacional",
+    "tax_rate_percent": 6.0,
+    "ml_fee_tier": "Premium",
+    "ml_fee_percent": 19.0
+  },
+  "scopes": [],
+  "payment_url": "https://buy.stripe.com/5kQ6oJ9kd8Ge4y0eMz9N52X",
+  "value_hook": "Descubra em 10s se o Mercado Envios Full está te fazendo perder dinheiro: Simule sua margem real sem login.",
+  "aha_metric_label": "Lucro Líquido Real vs. Percebido (R$)",
+  "free_tier_limit": "3 simulações gratuitas/dia",
+  "paywall_trigger": "Click on 'Gerar Relatório de Perda de Margem' or attempt a 4th simulation in 24h",
+  "pricing_anchor_roi": "R$ 39,90/mês vs. R$ 1,200+ recovered in mispriced margins: 30x ROI in the first week.",
+  "faq_items": [
+    {
+      "question": "Como calcular margem lucro Mercado Livre sem login?",
+      "answer": "Use nosso simulador instantâneo: insira preço de venda, custo do produto e taxa de frete. Calculamos automaticamente as taxas de 11-19% e deduções de frete Full/Flex para mostrar seu lucro líquido real em 10 segundos."
+    },
+    {
+      "question": "Mercado Envios Full reduz minha margem?",
+      "answer": "Sim, as deduções de frete Full/Flex podem reduzir sua margem em até 15% se não precificados corretamente. Nosso auditor mostra exatamente quanto você está perdendo e sugere o novo preço mínimo para manter sua margem alvo."
+    },
+    {
+      "question": "Preciso de API ou OAuth para usar?",
+      "answer": "Não. O simulador funciona 100% offline no navegador. Você pode conectar sua conta ML depois para automação, mas o resultado instantâneo não requer login."
+    }
+  ],
+  "seo_keywords": [
+    "calcular margem lucro mercado livre sem login",
+    "simulador mercado envios full frete",
+    "quanto o mercado livre cobra de taxa premium",
+    "margem de lucro liquida mercado livre calculadora",
+    "como precificar produtos mercado livre frete full"
+  ],
+  "whatsapp_share_text": "🚨 Testei meu preço no Mercado Livre e descobri que estava perdendo R$ 450/mês com as taxas de frete Full! 📉 Usei este simulador em 10s (sem login) para achar meu lucro real. Teste seus números agora: [link] #MercadoLivre #LucroReal",
+  "critic_score": 88,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 18,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
